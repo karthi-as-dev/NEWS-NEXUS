@@ -1,0 +1,7 @@
+{
+  "name": "NEWS NEXUS",
+  "description": "Ultra-modern, personalized AI news summarizer with real-time intelligence and bias analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
